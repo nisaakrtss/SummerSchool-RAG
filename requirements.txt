@@ -1,0 +1,4 @@
+openai
+foundry-local-sdk-winml
+pypdf
+numpy
